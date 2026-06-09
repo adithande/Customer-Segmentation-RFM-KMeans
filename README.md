@@ -12,6 +12,9 @@ The objective is to identify high-value customers, loyal customers, at-risk cust
 The insights generated can help businesses improve customer retention, loyalty programs, and marketing campaigns.
 
 ---
+## Input source ##
+
+https://archive.ics.uci.edu/dataset/352/online+retail
 
 ## Business Problem
 
